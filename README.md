@@ -52,8 +52,8 @@ PocketBase moved its repositories from GitHub to [ganigeorgiev.com](https://gani
 - [PocketBaseUML](https://pocketbase-uml.github.io/) - Generate UML diagrams from PocketBase databases. ![GitHub Repo stars](https://img.shields.io/github/stars/pocketbase-uml/pocketbase-uml.github.io)
 - [pocketbase-mcp](https://github.com/mrwyndham/pocketbase-mcp) - MCP server for building PocketBase apps with AI assistants. ![GitHub Repo stars](https://img.shields.io/github/stars/mrwyndham/pocketbase-mcp)
 - [pb-ext](https://github.com/magooney-loon/pb-ext) - Enhanced PocketBase server with monitoring, logging & API docs. ![GitHub Repo stars](https://img.shields.io/github/stars/magooney-loon/pb-ext)
-- [refine-pocketbase](https://github.com/kruschid/refine-pocketbase) - Data, auth and live providers for building refine apps on PocketBase. ![GitHub Repo stars](https://img.shields.io/github/stars/kruschid/refine-pocketbase)
 - [PocketBlocks](https://github.com/pedrozadotdev/pocketblocks) - Openblocks low-code app builder integrated with PocketBase. ![GitHub Repo stars](https://img.shields.io/github/stars/pedrozadotdev/pocketblocks)
+- [refine-pocketbase](https://github.com/kruschid/refine-pocketbase) - Data, auth and live providers for building refine apps on PocketBase. ![GitHub Repo stars](https://img.shields.io/github/stars/kruschid/refine-pocketbase)
 
 ## Major Community Projects
 
