@@ -152,7 +152,7 @@ PocketBase moved its repositories from GitHub to [ganigeorgiev.com](https://gani
 - [wanderer](https://wanderer.to) - Self-hosted trail database for saving and planning hikes. ![GitHub Repo stars](https://img.shields.io/github/stars/open-wanderer/wanderer)
 - [CheckCle](https://github.com/operacle/checkcle) - Self-hosted monitoring platform with uptime checks, distributed checks, incident tracking and alerts. ![GitHub Repo stars](https://img.shields.io/github/stars/operacle/checkcle)
 - [Primo](https://primo.build) - Builder for client-editable websites, with a PocketBase backend. ![GitHub Repo stars](https://img.shields.io/github/stars/primocms/primo)
-- [tinykit](https://tinykit.studio) - Self-hosted AI app builder with a PocketBase realtime database and storage. ![GitHub Repo stars](https://img.shields.io/github/stars/tinykit-studio/tinykit)
+- [tinykit](https://github.com/tinykit-studio/tinykit) - Self-hosted AI app builder with a PocketBase realtime database and storage. ![GitHub Repo stars](https://img.shields.io/github/stars/tinykit-studio/tinykit)
 - [Dashwise](https://github.com/andreasmolnardev/dashwise) - All-in-one homelab dashboard. ![GitHub Repo stars](https://img.shields.io/github/stars/andreasmolnardev/dashwise)
 - [Cially](https://github.com/cially/cially) - Analytics dashboard for Discord servers: member activity, engagement trends and statistics. ![GitHub Repo stars](https://img.shields.io/github/stars/cially/cially)
 - [OpenSOHO](https://github.com/rubenbe/opensoho) - OpenWISP alternative for managing a small number of OpenWrt network devices. ![GitHub Repo stars](https://img.shields.io/github/stars/rubenbe/opensoho)
