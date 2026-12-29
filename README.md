@@ -116,6 +116,7 @@ PocketBase moved its repositories from GitHub to [ganigeorgiev.com](https://gani
 - [Railway](https://github.com/metruzanca/pocketbase_railway) - Guide to deploy on Railway.
 - [AWS Lightsail](https://github.com/boustanihani/pocketbase-lightsail-hosting) - Guide to deploy to AWS Lightsail.
 - [LocalXpose](https://localxpose.io/docs/tutorials/expose-pocketbase-backend) - Allow public access to a localhost instance.
+- [PocketsHub](https://pocketshub.com) - Managed PocketBase hosting with forkable schema + hooks templates, an in-browser hooks editor, and an MCP server for coding agents.
 
 ## TypeScript tools
 
